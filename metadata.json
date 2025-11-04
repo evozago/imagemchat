@@ -1,0 +1,7 @@
+{
+  "name": "Assistente de Vendas IA para Shopify",
+  "description": "Um assistente de vendas com inteligência artificial para lojas Shopify. Os usuários podem conversar por texto, imagem ou voz para perguntar sobre produtos, verificar o estoque e receber recomendações personalizadas.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
